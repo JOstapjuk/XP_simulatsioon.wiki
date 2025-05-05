@@ -18,7 +18,7 @@
 
 - **Lisa skeem või joonis**
 
-![{XP-Diagramm}](https://upload.wikimedia.org/wikipedia/commons/0/0e/Extreme_Programming.svg)
+![image](https://github.com/user-attachments/assets/620fcc79-9605-40c2-b40a-b587366ccfea)
 
 - **Eelised**
 
@@ -68,7 +68,7 @@
 
 - **Diagram**
 
-    ![XP Diagram](https://upload.wikimedia.org/wikipedia/commons/0/0e/Extreme_Programming.svg)
+    ![image](https://github.com/user-attachments/assets/e60e3c65-e6b2-4fc6-9608-0575148068bd)
 
 - **Advantages**
 
